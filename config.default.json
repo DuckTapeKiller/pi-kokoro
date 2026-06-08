@@ -1,0 +1,7 @@
+{
+  "defaultVoices": {
+    "en": "bf_emma",
+    "es": "em_alex"
+  },
+  "askEachTime": false
+}

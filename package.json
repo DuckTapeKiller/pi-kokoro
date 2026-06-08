@@ -1,0 +1,48 @@
+{
+  "name": "pi-kokoro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pi extension for reading documents and articles aloud using Kokoro TTS.",
+  "author": "DuckTapeKiller",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "kokoro",
+    "tts"
+  ],
+  "license": "UNLICENSED",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "lint": "eslint kokoro-tts.ts index.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.4.4",
+    "franc": "^6.2.0",
+    "jsdom": "^24.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^20.0.0",
+    "eslint": "^9.0.0",
+    "eslint-plugin-security": "^3.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.4.0",
+    "typescript-eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

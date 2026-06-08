@@ -10,7 +10,7 @@
     "kokoro",
     "tts"
   ],
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "pi": {
     "extensions": [

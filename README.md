@@ -281,4 +281,4 @@ tool. No exceptions.
 
 ## License
 
-UNLICENSED — private use only.
+MIT — Copyright (c) 2026 DuckTapeKiller. See [LICENSE](./LICENSE).

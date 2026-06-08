@@ -36,7 +36,24 @@ Reads documents and articles aloud using [Kokoro TTS](https://github.com/hexgrad
 
 ## Installation
 
-### 1. Create the Python environment
+### Quick install (one command)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/DuckTapeKiller/pi-kokoro/main/install.sh | bash
+```
+
+### Manual install
+
+#### 1. Clone into your pi extensions directory
+
+```bash
+cd ~/.pi/agent/extensions
+git clone https://github.com/DuckTapeKiller/pi-kokoro.git
+cd pi-kokoro
+npm install
+```
+
+#### 2. Create the Python environment
 
 ```bash
 python3 -m venv ~/.kokoro-env
@@ -46,7 +63,7 @@ pip install kokoro soundfile numpy
 pip install python-docx pymupdf
 ```
 
-### 2. Install FFmpeg (for audio playback)
+#### 3. Install FFmpeg (for audio playback)
 
 ```bash
 # macOS
@@ -56,28 +73,18 @@ brew install ffmpeg
 sudo apt install ffmpeg
 ```
 
-### 3. Install the extension
-
-Copy the extension folder to your pi extensions directory:
-
-```bash
-cp -r pi-kokoro ~/.pi/agent/extensions/pi-kokoro
-```
-
-### 4. Copy the default config
+#### 4. Set up your config
 
 ```bash
 mkdir -p ~/.kokoro-tts
 cp ~/.pi/agent/extensions/pi-kokoro/config.default.json ~/.kokoro-tts/config.json
 ```
 
-This sets **bf_emma** (British English Female) as the default English voice and **em_alex** (Spanish Male) as the default Spanish voice. Edit the file anytime to change them.
+This sets **bf_emma** (British English Female) as the default English voice and **em_alex** (Spanish Male) as the default Spanish voice. Edit `~/.kokoro-tts/config.json` anytime to change them.
 
-> **Important:** `kokoro-read.py` must be present inside the extension folder. It is included in this repository — do not move it elsewhere.
+#### 5. Restart pi
 
-### 5. Restart pi
-
-The extension will be loaded automatically on next start.
+The extension loads automatically on next start.
 
 ---
 
